@@ -2,6 +2,7 @@
 
 Навигация по вики:
 * [Главная страница](https://github.com/PI21v/LibBot/wiki/General)
+* [Описание](https://github.com/PI21v/LibBot/wiki/Description)
 * Страницы участников проекта:
    - [Тимлид](https://github.com/PI21v/LibBot/wiki/Member---team-leader)
    - [Сеньор](https://github.com/PI21v/LibBot/wiki/Member-senior-C%23-dev)
