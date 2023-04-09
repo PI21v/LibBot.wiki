@@ -3,6 +3,11 @@
 Навигация по вики:
 * [Главная страница](https://github.com/PI21v/LibBot/wiki/General)
 * [Описание](https://github.com/PI21v/LibBot/wiki/Description)
+* Основная документация проекта:
+   - [Опросный лист](https://github.com/PI21v/LibBot/blob/main/Questions_Library-telegram-bot.doc)
+   - [Спецификацию программного обеспечения](https://github.com/PI21v/LibBot/blob/SRS/SRS.doc)
+   - [Графический интерфейс пользователя](https://github.com/PI21v/LibBot/tree/SRS/GUI)
+   - [Пользовательские истории](https://github.com/PI21v/LibBot/blob/main/Users_Story_Lib_Bot%20(1).doc)
 * Страницы участников проекта:
    - [Тимлид](https://github.com/PI21v/LibBot/wiki/Member---team-leader)
    - [Сеньор](https://github.com/PI21v/LibBot/wiki/Member-senior-C%23-dev)
