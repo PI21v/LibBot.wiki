@@ -1,7 +1,7 @@
 Добро пожаловать на главную по вики по LibBot!
 
 Навигация по вики:
-* [Главная страница](https://github.com/PI21v/LibBot/wiki/General)
+* [Домашняя страница](https://github.com/PI21v/LibBot/wiki)
 * [Описание](https://github.com/PI21v/LibBot/wiki/Description)
 * Основная документация проекта:
    - [Опросный лист](https://github.com/PI21v/LibBot/blob/main/Questions_Library-telegram-bot.doc)
