@@ -2,4 +2,5 @@
  
 
 [Вернуться на главную страницу](https://github.com/PI21v/LibBot/wiki/General)
+
 ![image](https://user-images.githubusercontent.com/120683900/230797173-3bbad519-d007-4b44-90d4-df47cf83be33.png)
