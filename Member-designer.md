@@ -1,2 +1,2 @@
 Здравствуйте, я [Designer](https://github.com/Virus1es) этого проекта. В команде я занимаюсь тем, что придумываю _красивый_, а главное _понятный и удобный_ интерфейс, чтобы вам было приятно пользоваться всем функционалом нашего **бота**.
-![Воображение](https://i.gifer.com/embedded/download/FtJk.gif)
+![Воображение](https://e7.pngegg.com/pngimages/374/677/png-clipart-sticker-wall-decal-meme-spongebob-smiley-sticker.png)
