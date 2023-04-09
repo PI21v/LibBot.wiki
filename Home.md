@@ -3,4 +3,4 @@
 Навигация по вики:
 * [Главная страница](https://github.com/PI21v/LibBot/wiki/General)
 * Страницы участников проекта:
-#[Тимлид](https://github.com/PI21v/LibBot/wiki/Member---team-leader)
+##[Тимлид](https://github.com/PI21v/LibBot/wiki/Member---team-leader)
