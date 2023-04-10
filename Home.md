@@ -4,4 +4,4 @@
 
 [Перейти на главную страницу](https://github.com/PI21v/LibBot/wiki/General)
 
-![Home](https://i.pinimg.com/originals/2a/52/70/2a5270c1569bb47a4d88bece8860fb7f.jpg)
+![Home](https://www.meme-arsenal.com/memes/f6bfb34ea1e136d0304c65ee18eaace9.jpg)
