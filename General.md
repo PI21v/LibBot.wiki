@@ -16,7 +16,7 @@
    - [Тестировщик](https://github.com/PI21v/LibBot/wiki/Member-tester)
 * Страницы пользовательских историй распределенных по участникам проекта:
    - [Тимлид](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-team-leader)
-   - [Сеньор](https://github.com/PI21v/LibBot/wiki/Member-senior-C%23-dev)
+   - [Сеньор](https://github.com/PI21v/LibBot/wiki/User-story-Senior-C%23-dev)
    - [Сеньор №2](https://github.com/PI21v/LibBot/wiki/Member-senior-%D0%A1%23-developer)
    - [Дизайнер](https://github.com/PI21v/LibBot/wiki/Member-designer)
    - [Тестировщик](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-tester)
