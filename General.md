@@ -17,7 +17,7 @@
 * Страницы пользовательских историй распределенных по участникам проекта:
    - [Тимлид](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-team-leader)
    - [Сеньор](https://github.com/PI21v/LibBot/wiki/User-story-Senior-C%23-dev)
-   - [Сеньор №2](https://github.com/PI21v/LibBot/wiki/Member-senior-%D0%A1%23-developer)
+   - [Сеньор №2](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-C%23-Senior-Developer)
    - [Дизайнер](https://github.com/PI21v/LibBot/wiki/Member-designer)
    - [Тестировщик](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-tester)
 
