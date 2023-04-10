@@ -18,7 +18,7 @@
    - [Тимлид](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-team-leader)
    - [Сеньор](https://github.com/PI21v/LibBot/wiki/User-story-Senior-C%23-dev)
    - [Сеньор №2](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-C%23-Senior-Developer)
-   - [Дизайнер](https://github.com/PI21v/LibBot/wiki/Member-designer)
+   - [Дизайнер](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-Designer)
    - [Тестировщик](https://github.com/PI21v/LibBot/wiki/User-stories-%7C-tester)
 
 ![Libbot](https://sun9-29.userapi.com/impg/vUTDoItzz1GRhVrq4b07XVqckj0oTBcHDnjaiQ/Zj7EncU9h5U.jpg?size=880x440&quality=96&sign=50d5584357c67b7911334ae324f4e009&type=album)
